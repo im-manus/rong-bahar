@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>রং বাহার | Asian Paints Dealer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#ff6b00,#ff9800);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{
+font-size:3rem;
+}
+
+header p{
+font-size:1.2rem;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#fff;
+color:#ff6b00;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+section{
+padding:60px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#333;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card h3{
+color:#ff6b00;
+margin-bottom:10px;
+}
+
+.brand-box{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.brand{
+background:white;
+padding:15px 30px;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+font-weight:bold;
+}
+
+.contact{
+background:#222;
+color:white;
+text-align:center;
+}
+
+.contact a{
+color:#ff9800;
+text-decoration:none;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>রং বাহার</h1>
+<p>Authorized Asian Paints Dealer</p>
+<p>Nayagram, Jhargram, West Bengal</p>
+
+<a href="tel:9876543210" class="btn">📞 Call Now</a>
+</header>
+
+<section>
+<h2>আমাদের সম্পর্কে</h2>
+
+<div class="card">
+<p>
+রং বাহার Nayagram-এর একটি বিশ্বস্ত রংয়ের দোকান।
+এখানে Asian Paints, JK Maxx Paints এবং অন্যান্য উন্নতমানের
+রং, প্রাইমার, পুটি ও ওয়াটারপ্রুফিং সামগ্রী পাওয়া যায়।
+</p>
+</div>
+</section>
+
+<section>
+<h2>আমাদের সেবা</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎨 Interior Paint</h3>
+<p>ঘরের ভিতরের জন্য উন্নত মানের রং।</p>
+</div>
+
+<div class="card">
+<h3>🏠 Exterior Paint</h3>
+<p>বাইরের দেয়ালের জন্য দীর্ঘস্থায়ী রং।</p>
+</div>
+
+<div class="card">
+<h3>💧 Waterproofing</h3>
+<p>ছাদ ও দেয়াল সুরক্ষার সমাধান।</p>
+</div>
+
+<div class="card">
+<h3>🖌 Colour Consultation</h3>
+<p>আপনার বাড়ির জন্য সঠিক রং নির্বাচন।</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>আমাদের ব্র্যান্ডসমূহ</h2>
+
+<div class="brand-box">
+<div class="brand">Asian Paints</div>
+<div class="brand">JK Maxx Paints</div>
+</div>
+
+</section>
+
+<section>
+<h2>লোকেশন</h2>
+
+<div class="card">
+<p>📍 Nayagram, Jhargram, West Bengal</p>
+
+<p>
+<a href="https://maps.app.goo.gl/5W3UPsUYFY8L3JPH6" target="_blank">
+Google Map এ দেখুন
+</a>
+</p>
+</div>
+</section>
+
+<section class="contact">
+<h2>যোগাযোগ করুন</h2>
+
+<p>📞 Mobile: 9876543210</p>
+<p>💬 WhatsApp: 9876543210</p>
+<p>📍 Address: Nayagram, Jhargram</p>
+
+<br>
+
+<a href="https://wa.me/919876543210">
+WhatsApp Chat
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 রং বাহার | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/919876543210">
+WhatsApp
+</a>
+
+</body>
+</html>
